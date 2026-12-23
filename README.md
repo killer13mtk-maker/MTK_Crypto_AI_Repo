@@ -11,6 +11,10 @@ Free-first research prototype for crypto market-data collection and later paper-
 3. Approve Google Drive mounting when prompted.
 4. CSV data and the quality report will be saved under `MyDrive/MTK_Crypto_AI/`.
 
+## Phase 2: Baseline research model
+
+After Phase 1 has saved the CSV files to Google Drive, open [the Phase 2 notebook](https://colab.research.google.com/github/killer13mtk-maker/MTK_Crypto_AI_Repo/blob/main/notebooks/02_phase2_baseline_model.ipynb) and choose **Runtime → Run all**. It trains a simple chronological-holdout baseline and saves test metrics and paper-signal candidates under `MyDrive/MTK_Crypto_AI/reports/phase2/`. These are research outputs only, not live trading signals.
+
 ## Current scope
 
 - Public Binance Vision Spot klines only (BTCUSDT, ETHUSDT, SOLUSDT; 15m, 1h, 4h; 180 days).
