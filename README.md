@@ -19,7 +19,7 @@ After Phase 1 has saved the CSV files to Google Drive, open [the Phase 2 noteboo
 
 - Public Binance Vision Spot klines only (BTCUSDT, ETHUSDT, SOLUSDT; 15m, 1h, 4h; 180 days).
 - Data validation report.
-- No model has been trained yet.
+- The baseline notebook is committed; no successful Colab training run or model metrics have been verified yet.
 - No Futures feed, exchange account keys, or live order execution is included.
 
 ## Safety
